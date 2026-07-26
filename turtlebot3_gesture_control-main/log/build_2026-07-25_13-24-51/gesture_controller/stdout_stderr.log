@@ -1,0 +1,29 @@
+running egg_info
+creating build/gesture_controller/gesture_controller.egg-info
+writing build/gesture_controller/gesture_controller.egg-info/PKG-INFO
+writing dependency_links to build/gesture_controller/gesture_controller.egg-info/dependency_links.txt
+writing entry points to build/gesture_controller/gesture_controller.egg-info/entry_points.txt
+writing requirements to build/gesture_controller/gesture_controller.egg-info/requires.txt
+writing top-level names to build/gesture_controller/gesture_controller.egg-info/top_level.txt
+writing manifest file 'build/gesture_controller/gesture_controller.egg-info/SOURCES.txt'
+reading manifest file 'build/gesture_controller/gesture_controller.egg-info/SOURCES.txt'
+writing manifest file 'build/gesture_controller/gesture_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build
+creating /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib
+creating /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib/gesture_controller
+copying gesture_controller/__init__.py -> /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib/gesture_controller
+copying gesture_controller/gesture_control.py -> /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib/gesture_controller
+running install
+running install_lib
+creating /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller
+copying /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib/gesture_controller/__init__.py -> /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller
+copying /home/george/turtlebot3_gesture_control-main/build/gesture_controller/build/lib/gesture_controller/gesture_control.py -> /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller
+byte-compiling /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller/gesture_control.py to gesture_control.cpython-310.pyc
+running install_egg_info
+Copying build/gesture_controller/gesture_controller.egg-info to /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/python3.10/site-packages/gesture_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing gesture_control script to /home/george/turtlebot3_gesture_control-main/install/gesture_controller/lib/gesture_controller
+writing list of installed files to '/home/george/turtlebot3_gesture_control-main/build/gesture_controller/install.log'

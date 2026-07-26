@@ -1,0 +1,2 @@
+[console_scripts]
+gesture_control = gesture_controller.gesture_control:main
